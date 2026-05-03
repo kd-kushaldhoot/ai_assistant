@@ -1,0 +1,34 @@
+{
+  "identity": {
+    "name": {
+      "value": "Kushal",
+      "updated": "2026-04-05"
+    },
+    "job": {
+      "value": "person being assisted",
+      "updated": "2026-04-05"
+    }
+  },
+  "preferences": {},
+  "projects": {},
+  "relationships": {},
+  "wishes": {},
+  "notes": {
+    "sending_message": {
+      "value": "sending a hi message",
+      "updated": "2026-04-05"
+    },
+    "working_on_sunday": {
+      "value": "started working on Sunday",
+      "updated": "2026-04-05"
+    },
+    "whatsapp_group_name": {
+      "value": "Chui Mui AI temporary",
+      "updated": "2026-04-05"
+    },
+    "greeting": {
+      "value": "User greeted with 'Hey Sunday'",
+      "updated": "2026-04-05"
+    }
+  }
+}
