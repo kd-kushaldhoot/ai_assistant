@@ -7,6 +7,10 @@
     "job": {
       "value": "person being assisted",
       "updated": "2026-04-05"
+    },
+    "nationality": {
+      "value": "Indian",
+      "updated": "2026-05-03"
     }
   },
   "preferences": {},
@@ -29,6 +33,10 @@
     "greeting": {
       "value": "User greeted with 'Hey Sunday'",
       "updated": "2026-04-05"
+    },
+    "hears_well": {
+      "value": "Can hear loud and clear",
+      "updated": "2026-05-03"
     }
   }
 }
